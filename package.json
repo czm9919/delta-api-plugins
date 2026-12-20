@@ -1,0 +1,9 @@
+{
+  "name": "new-api-plugins",
+  "version": "3.4.0",
+  "private": true,
+  "workspaces": ["packages/*", "plugins/*"],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  }
+}
