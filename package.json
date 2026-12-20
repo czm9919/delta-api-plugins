@@ -1,5 +1,5 @@
 {
-  "name": "new-api-plugins",
+  "name": "delta-api-plugins",
   "version": "3.4.0",
   "private": true,
   "workspaces": ["packages/*", "plugins/*"],
